@@ -1,0 +1,43 @@
+# HR Employee Attrition Analysis
+
+## Project Overview
+An interactive HR Analytics Dashboard developed to analyze employee attrition patterns, workforce demographics, salary trends, and employee retention across different departments and job roles.
+
+## Tools & Technologies
+- Microsoft Power BI
+- Microsoft Excel
+- SQL
+- Power Query
+- DAX
+
+## Key Features
+- Employee headcount analysis
+- Overall employee attrition rate
+- Department-wise attrition analysis
+- Age group-wise employee analysis
+- Job role analysis
+- Salary and workforce demographics
+
+## Data Preparation
+- Imported HR employee dataset.
+- Cleaned and transformed data using Excel and Power Query.
+- Created calculated columns for employee age groups.
+- Developed DAX measures for key HR metrics.
+- Designed interactive dashboard visualizations.
+
+## Key KPIs
+- Total Employees
+- Attrition Count
+- Attrition Rate
+
+## Dashboard Preview
+Dashboard screenshots will be added here.
+
+## Project Files
+Power BI dashboard, dataset documentation, and supporting files will be uploaded to this repository.
+
+---
+
+**Author:** Dhivyadharshini  
+**Domain:** Data Analytics  
+**Project Type:** Personal Portfolio Project
